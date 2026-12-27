@@ -3,4 +3,7 @@ name = "advent2026"
 version = "0.1.0"
 edition = "2024"
 
+[dev-dependencies]
+indoc = "2.0.9"
 [dependencies]
+itertools = "0.16.0"
